@@ -1,0 +1,255 @@
+@import "tailwindcss";
+
+@theme {
+  --font-pixel: var(--font-pixelify), "Pixelify Sans", cursive, monospace;
+  --font-sans: var(--font-pixelify), "Pixelify Sans", cursive, monospace;
+  --font-mono: var(--font-geist-mono), monospace;
+}
+
+:root {
+  --mc-bg: #edf5fe;
+  --mc-border-blue: #3b82f6;
+  --mc-border-dark: #1e293b;
+}
+
+*, *::before, *::after, html, body, input, button, select, textarea {
+  font-family: var(--font-pixelify), "Pixelify Sans", cursive, monospace;
+}
+
+body {
+  background-color: #edf5fe;
+  color: #1e293b;
+  font-family: var(--font-pixelify), "Pixelify Sans", cursive, monospace;
+  overflow-x: hidden;
+}
+
+/* Custom Minecraft Typography */
+.font-pixel {
+  font-family: var(--font-pixelify), "Pixelify Sans", cursive, monospace;
+}
+
+/* 3D Pixelated Hero Title */
+.mc-hero-title {
+  font-family: var(--font-pixelify), "Pixelify Sans", cursive, monospace;
+  text-shadow: 
+    2px 2px 0px #cbd5e1,
+    -1px -1px 0px #ffffff;
+  letter-spacing: -0.01em;
+}
+
+/* Vibrant Minecraft Gradient Title */
+.mc-gradient-text {
+  font-family: var(--font-pixelify), "Pixelify Sans", cursive, monospace;
+  background: linear-gradient(135deg, #2563eb 0%, #38bdf8 35%, #a855f7 70%, #ec4899 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(2px 2px 0px rgba(168, 85, 247, 0.25));
+  letter-spacing: -0.01em;
+}
+
+/* Pixel Rendering */
+.rendering-pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* Minecraft Speech Bubble */
+.mc-speech-bubble {
+  position: relative;
+  background: #ffffff;
+  border: 2px solid #334155;
+  box-shadow: 2px 2px 0px #1e293b;
+  font-family: var(--font-pixelify), "Pixelify Sans", monospace;
+}
+
+.mc-speech-bubble::after {
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  left: 18px;
+  width: 0;
+  height: 0;
+  border-left: 7px solid transparent;
+  border-right: 7px solid transparent;
+  border-top: 8px solid #ffffff;
+  z-index: 2;
+}
+
+.mc-speech-bubble::before {
+  content: "";
+  position: absolute;
+  bottom: -11px;
+  left: 17px;
+  width: 0;
+  height: 0;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-top: 10px solid #334155;
+  z-index: 1;
+}
+
+/* Minecraft Oak Wood Board */
+.mc-wood-board {
+  background: #b6804f;
+  background-image: 
+    linear-gradient(90deg, rgba(92, 55, 23, 0.1) 1px, transparent 1px),
+    linear-gradient(rgba(255, 255, 255, 0.15), rgba(0, 0, 0, 0.1));
+  border: 2px solid #5c3717;
+  box-shadow: 
+    inset 1px 1px 0px rgba(255, 255, 255, 0.4),
+    inset -1px -1px 0px rgba(92, 55, 23, 0.6),
+    2px 3px 0px rgba(0, 0, 0, 0.25);
+  font-family: var(--font-pixelify), "Pixelify Sans", monospace;
+}
+
+/* Minecraft Wood Fence Post */
+.mc-wood-post {
+  background: #8c5828;
+  border-left: 1px solid #b6804f;
+  border-right: 1px solid #5c3717;
+  box-shadow: 1px 1px 0px rgba(0, 0, 0, 0.2);
+}
+
+/* Minecraft 3D Beveled Buttons */
+.mc-btn-blue {
+  background: linear-gradient(180deg, #38bdf8 0%, #2563eb 100%);
+  color: #ffffff;
+  border-top: 2px solid #7dd3fc;
+  border-left: 2px solid #7dd3fc;
+  border-right: 2px solid #1d4ed8;
+  border-bottom: 3px solid #1e3a8a;
+  box-shadow: 0 2px 4px rgba(37, 99, 235, 0.25);
+  transition: all 0.1s ease-in-out;
+  font-family: var(--font-pixelify), "Pixelify Sans", cursive, monospace;
+  font-weight: 700;
+  text-shadow: 1px 1px 0px #1e3a8a;
+}
+.mc-btn-blue:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+.mc-btn-blue:active {
+  transform: translateY(2px);
+  border-top-width: 2px;
+  border-bottom-width: 1px;
+  box-shadow: none;
+}
+
+.mc-btn-pink {
+  background: linear-gradient(180deg, #f472b6 0%, #db2777 100%);
+  color: #ffffff;
+  border-top: 2px solid #fbcfe8;
+  border-left: 2px solid #fbcfe8;
+  border-right: 2px solid #be185d;
+  border-bottom: 3px solid #9d174d;
+  box-shadow: 0 2px 4px rgba(219, 39, 119, 0.25);
+  transition: all 0.1s ease-in-out;
+  font-family: var(--font-pixelify), "Pixelify Sans", cursive, monospace;
+  font-weight: 700;
+  text-shadow: 1px 1px 0px #9d174d;
+}
+.mc-btn-pink:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+.mc-btn-pink:active {
+  transform: translateY(2px);
+  border-top-width: 2px;
+  border-bottom-width: 1px;
+  box-shadow: none;
+}
+
+.mc-btn-yellow {
+  background: linear-gradient(180deg, #fbbf24 0%, #d97706 100%);
+  color: #ffffff;
+  border-top: 2px solid #fef08a;
+  border-left: 2px solid #fef08a;
+  border-right: 2px solid #b45309;
+  border-bottom: 3px solid #92400e;
+  box-shadow: 0 2px 4px rgba(217, 119, 6, 0.25);
+  transition: all 0.1s ease-in-out;
+  font-family: var(--font-pixelify), "Pixelify Sans", cursive, monospace;
+  font-weight: 700;
+  text-shadow: 1px 1px 0px #92400e;
+}
+.mc-btn-yellow:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+.mc-btn-yellow:active {
+  transform: translateY(2px);
+  border-top-width: 2px;
+  border-bottom-width: 1px;
+  box-shadow: none;
+}
+
+.mc-btn-green {
+  background: linear-gradient(180deg, #10b981 0%, #059669 100%);
+  color: #ffffff;
+  border-top: 2px solid #6ee7b7;
+  border-left: 2px solid #6ee7b7;
+  border-right: 2px solid #047857;
+  border-bottom: 3px solid #065f46;
+  box-shadow: 0 2px 4px rgba(5, 150, 105, 0.25);
+  transition: all 0.1s ease-in-out;
+  font-family: var(--font-pixelify), "Pixelify Sans", cursive, monospace;
+  font-weight: 700;
+  text-shadow: 1px 1px 0px #065f46;
+}
+.mc-btn-green:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+.mc-btn-green:active {
+  transform: translateY(2px);
+  border-top-width: 2px;
+  border-bottom-width: 1px;
+  box-shadow: none;
+}
+
+.mc-btn-white {
+  background: linear-gradient(180deg, #ffffff 0%, #f1f5f9 100%);
+  color: #334155;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #cbd5e1;
+  border-bottom: 3px solid #94a3b8;
+  box-shadow: 0 2px 4px rgba(100, 116, 139, 0.12);
+  transition: all 0.1s ease-in-out;
+  font-family: var(--font-pixelify), "Pixelify Sans", cursive, monospace;
+  font-weight: 700;
+}
+.mc-btn-white:hover {
+  background: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 3px 6px rgba(100, 116, 139, 0.2);
+}
+.mc-btn-white:active {
+  transform: translateY(2px);
+  border-bottom-width: 1px;
+  box-shadow: none;
+}
+
+/* Animations */
+@keyframes gentle-bob {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+.animate-gentle {
+  animation: gentle-bob 3s ease-in-out infinite;
+}
+
+@keyframes cloud-drift {
+  0% { transform: translateX(0); }
+  50% { transform: translateX(12px); }
+  100% { transform: translateX(0); }
+}
+
+.animate-cloud {
+  animation: cloud-drift 8s ease-in-out infinite;
+}
